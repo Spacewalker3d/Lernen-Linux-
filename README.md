@@ -1,2 +1,2 @@
-# Lernen-Linux-
+# Lernen-Linux
 Grundlage von Linux lernen
